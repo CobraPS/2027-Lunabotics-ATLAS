@@ -1,6 +1,9 @@
 build/
 install/
 log/
+*.py[od]
+.vscode/
+.pytest_cache/
 .DS_Store
 __pycache__/
 *.pyc
