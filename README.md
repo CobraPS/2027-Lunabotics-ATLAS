@@ -65,7 +65,7 @@ ros2 launch atlas_bringup atlas.launch.py nt_server:=10.0.0.2
 
 The `nt_server` argument defaults to an empty string, so no NetworkTables server is configured until you supply one. The example `10.0.0.2` is a documentation-only placeholder; replace it with the confirmed RoboRIO NetworkTables address.
 
-## Unitree L2 LiDAR
+## 2x Unitree L2 LiDAR
 
 The Unitree L2 driver (vendored in `src/unilidar_sdk2/`) can launch independently of the RoboRIO bridge.
 
