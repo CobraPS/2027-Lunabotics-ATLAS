@@ -4,3 +4,4 @@ log/
 .DS_Store
 __pycache__/
 *.pyc
+/src/zed-ros2-wrapper/
